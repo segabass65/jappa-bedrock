@@ -18,37 +18,56 @@
 
 ## 🔗 Dependencies
 
-This repository uses [Nix](https://nixos.org) to provide a consistent development environment via `nix-shell` with all the necessary tools.
+### ❄️ Nix (Recommended)
+
+This repository uses [Nix](https://nixos.org) to provide a consistent<!--
+--> development environment via `nix develop` with all the necessary tools.
 
 > [!WARNING]
-> Nix is natively supported only on Unix-like operating systems (Linux and macOS). Windows users can use it via WSL2 (Windows Subsystem for Linux).
+> Nix is natively supported only on Unix-like operating<!--
+--> systems (GNU/Linux and macOS). Windows users<!--
+--> can use it via WSL2 (Windows Subsystem for Linux).
 
 ### ✍️ Manual Installation (Alternative)
-If you prefer not to use Nix, or if you are on a system that doesn't support it, you can install all the required tools manually. You will need:
+If you prefer not to use Nix, or if you are on a<!--
+--> system that doesn't support it, you can install<!--
+--> all the required tools manually. You will need:
 
-* [GNU Make](https://ftp.gnu.org/gnu/make/) – For automating the packaging process.
-* [minizip-ng](https://github.com/zlib-ng/minizip-ng) – For packaging of zip archives.
+* [GNU Make](https://ftp.gnu.org/gnu/make/) –<!--
+--> For automating the packaging process.
+* [minizip-ng](https://github.com/zlib-ng/minizip-ng) –<!--
+--> For packaging of zip archives.
 * [yq](https://github.com/mikefarah/yq) – For parsing TOML.
+
+## ⚙️ Configuration
+
+Project metadata and build paths (such as the pack name,<!--
+--> version, and source directories) are configured in the<!--
+--> [`project.toml`](project.toml) file. The structure of this<!--
+--> file is heavily inspired by the Python `pyproject.toml` specification.
 
 ## 🛠️ Packaging
 
-> [!TIP]
+> [!NOTE]
 > 📁 [`src/`](src/) – Contains the source files of the pack.
 >
 > 📦 [`packs/`](packs/) – Contains final, ready-to-use packs.
 
-1. **Enter the Nix environment:**
-   Open your terminal in the root directory of the repository and run:
-   ```bash
-   nix-shell
-   ```
-   *This will automatically download and install all necessary tools.*
+1. **Enter the Nix development environment:**
+    Open your terminal in the root directory of the<!--
+    --> repository and run the command below. This will<!--
+    --> automatically download and install all necessary tools:
+
+    ```bash
+    nix develop
+    ```
 
 2. **Build the pack:**
-   Inside the Nix shell, run the following command to package:
-   ```bash
-   make
-   ```
+    Inside the Nix environment, run the following command to package:
+
+    ```bash
+    make
+    ```
 
 ## 💝 Acknowledgements
 
