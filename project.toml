@@ -1,8 +1,18 @@
 [project]
 name = "jappa-bedrock"
 version = "2.0"
-packs-dir = "packs"
-src-dir = "src"
+
+license = "ARR"
+readme-files = [
+  "README.md",
+  "modrinth.md",
+]
+license-files = ["src/LICENSE"]
+
+[project.dirs]
+assets = "assets"
+packs = "packs"
+src = "src"
 
 [[project.authors]]
 name = "SegaBASS (segabass65)"
@@ -12,6 +22,10 @@ email = "segabass65@proton.me"
 Author = "https://github.com/segabass65"
 Repository = "https://github.com/segabass65/jappa-bedrock"
 Modrinth = "https://modrinth.com/resourcepack/jappa-bedrock"
+
+[tool.mc-pack-env]
+license = "MIT"
+license-files = ["LICENSE"]
 
 [[tool.mc-pack-env.authors]]
 name = "SegaBASS (segabass65)"

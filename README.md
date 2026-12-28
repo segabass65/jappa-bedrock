@@ -14,7 +14,7 @@
 
 ## 🔍 Overview
 
-![Screenshot](assets/screenshot.png)
+![Screenshot](assets/share/screenshot.png)
 
 ## 🔗 Dependencies
 
