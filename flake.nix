@@ -1,7 +1,7 @@
 {
   description = ''
-    🕳️ Minecraft Java Edition resource pack that
-    reimagines the Bedrock texture completely from scratch.
+    🕳️ Minecraft Java Edition resource pack that reimagines the Bedrock texture
+    completely from scratch.
   '';
 
   inputs = {
